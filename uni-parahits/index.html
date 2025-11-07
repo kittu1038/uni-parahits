@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNI-PARAHITS - The Future of Work</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <style>
+        /* ========== BASIC SETUP ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', 'Arial', sans-serif;
+            background-color: #0A0A10; /* Gehra black/blue */
+            color: #E0E0E0;
+            line-height: 1.7;
+        }
+        
+        /* Utility Class */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        /* Har section ke beech mein space */
+        section {
+            padding: 80px 0;
+        }
+        
+        h1, h2, h3 {
+            color: #FFFFFF;
+            font-weight: 700;
+        }
+        
+        h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        h3 { font-size: 1.5rem; margin-bottom: 15px; }
+        
+        /* ========== 1. HERO SECTION (Aapka Vision) ========== */
+        .hero {
+            padding-top: 100px; /* Navbar ki jagah */
+            text-align: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            /* YEH HAI AAPKA ATTRACTION: Gradient Text */
+            background: linear-gradient(90deg, #4F46E5, #00D1FF, #A78BFA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -2px;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            color: #a0aec0;
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+        
+        /* Buttons */
+        .btn {
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            display: inline-block;
+            margin: 0 10px;
+        }
+        .btn-primary {
+            background-color: #4F46E5; /* Tech Violet */
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background-color: #4338CA;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #E0E0E0;
+            border-color: #4A5568;
+        }
+        .btn-secondary:hover {
+            background-color: #4A5568;
+        }
+
+        /* ========== 2. PROBLEM SECTION (Aapka Market) ========== */
+        .problem-grid {
+            display: flex;
+            gap: 40px;
+        }
+        .problem-card {
+            flex: 1;
+            background-color: #121722;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #2a2e3b;
+        }
+        .problem-card .icon {
+            font-size: 2.5rem;
+            color: #A78BFA; /* Lavender */
+            margin-bottom: 20px;
+        }
+        
+        /* ========== 3. SOLUTION SECTION (Aapka Plan) ========== */
+        #solution {
+            background-color: #121722; /* Section ko alag dikhane ke liye */
+        }
+        .solution-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+        .solution-step:nth-child(even) { /* Steps ko alternate karne ke liye */
+            flex-direction: row-reverse;
+        }
+        .solution-text, .solution-icon {
+            flex: 1;
+            padding: 0 30px;
+        }
+        .solution-icon i {
+            font-size: 8rem; /* Bade, attractive icons */
+            color: #00D1FF; /* Electric Blue */
+            display: block;
+            text-align: center;
+        }
+        .solution-step h3 {
+            font-size: 2rem;
+            color: #00D1FF;
+        }
+
+        /* ========== 4. FINAL CTA SECTION ========== */
+        #cta {
+            text-align: center;
+            background: linear-gradient(180deg, #0A0A10, #1c1642); /* Halka gradient end */
+        }
+        #cta h2 {
+            font-size: 2.8rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        /* ========== Responsive (Mobile ke liye) ========== */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.1rem; }
+            
+            .problem-grid, .solution-step, .solution-step:nth-child(even) {
+                flex-direction: column;
+            }
+            .btn-container {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+            .btn {
+                width: 100%;
+                margin: 0;
+            }
+            .solution-icon {
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>UNI-PARAHITS</h1>
+        <p>Turning India’s 450 million underemployed into a high-skilled, global digital workforce.</p>
+        <div class="btn-container">
+            <a href="https://forms.gle/GumrxVKfur3UWnMt7" class="btn btn-primary">Join as a Worker</a>
+            <a href="https://forms.gle/aLfSNYgHqww9Pd5W7" class="btn btn-secondary">Hire a Worker</a>
+        </div>
+    </section>
+
+    <section id="problem">
+        <div class="container">
+            <h2 style="text-align: center;">A Massive Disconnect</h2>
+            <div class="problem-grid">
+                
+                <div class="problem-card">
+                    <div class="icon"><i class="fas fa-users-slash"></i></div>
+                    <h3>The Untapped Potential</h3>
+                    <p>India has 450M+ underemployed individuals with smartphones but no path into the digital economy. They lack "college degrees" but not intelligence or ambition.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="icon"><i class="fas fa-robot"></i></div>
+                    <h3>The AI Bottleneck</h3>
+                    <p>The global AI boom is creating an explosive demand for human-in-the-loop tasks (data labeling, moderation). This work is currently slow, expensive, and unscalable.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="solution">
+        <div class="container">
+            <h2 style="text-align: center;">Our 3-Step Solution</h2>
+
+            <div class="solution-step">
+                <div class="solution-text">
+                    <h3>1. Train & Verify</h3>
+                    <p>Our mobile app uses a gamified learning model to train users in high-demand digital skills (like image annotation). We verify their skills, turning a "novice" into a "Verified Worker."</p>
+                </div>
+                <div class="solution-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <div class="solution-step">
+                <div class="solution-text">
+                    <h3>2. Match & Manage</h3>
+                    <p>Our AI-powered platform matches Verified Workers to micro-tasks from global companies in real-time. A reputation system ensures high-quality work and worker growth.</p>
+                </div>
+                <div class="solution-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+            </div>
+
+            <div class="solution-step">
+                <div class="solution-text">
+                    <h3>3. Earn & Grow</h3>
+                    <p>Workers get paid instantly via UPI for every completed task. They build a "digital resume" based on their work, not a degree, allowing them to earn with dignity and grow their careers.</p>
+                </div>
+                <div class="solution-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <section id="cta">
+        <div class="container">
+            <h2>Ready to join the future of work?</h2>
+            <p style="font-size: 1.2rem; color: #a0aec0; max-width: 600px; margin: 0 auto 40px;">Whether you are looking for digital work or a scalable workforce, the revolution starts here.</p>
+            <div class="btn-container">
+                <a href="https://forms.gle/GumrxVKfur3UWnMt7" class="btn btn-primary">I am a Worker</a>
+                <a href="https://forms.gle/aLfSNYgHqww9Pd5W7" class="btn btn-secondary">I am a Business</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
